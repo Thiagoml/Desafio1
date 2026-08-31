@@ -1,0 +1,21 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    background-color: #6D4C41;
+}
+
+header img{
+    width: 5%;
+    margin: 0 0 0 2%;
+}
+
+header nav{
+    padding: 2%;
+}
+
+.container{
+    background-color: #A1887F;
+    margin: 0% 0% 0% 0%;
+    border: 0;
+    padding: 20px;
+}
